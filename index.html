@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAYBREAK Bakery & Cafe | รสหวาน ทานง่าย</title>
+    <!-- นำเข้าฟอนต์ภาษาไทย Prompt และฟอนต์อังกฤษ Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. แถบเมนูด้านบน (Sticky Navbar) -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.png" alt="DAYBREAK Logo" class="logo-img">
+                <span class="brand-name">DAYBREAK</span>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-item">หน้าแรก</a>
+                <a href="#menu" class="nav-item">เมนูแนะนำ</a>
+                <a href="#promotion" class="nav-item">โปรโมชั่น</a>
+                <a href="#highlights" class="nav-item">จุดเด่นของเรา</a>
+                <a href="#contact" class="nav-item">ติดต่อเรา</a>
+                <a href="#menu" class="btn btn-primary btn-sm">สั่งเลย</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. ส่วนต้อนรับหลัก (Hero Section) -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-banner-wrapper">
+                <img src="images/banner.jpg" alt="DAYBREAK รสหวาน ทานง่าย" class="hero-banner-img">
+            </div>
+            <div class="hero-action-bar">
+                <div class="hero-tagline">
+                    <h1>รสหวาน ทานง่าย</h1>
+                    <p>พาความอร่อยแบบวันหยุด มาให้คุณได้สัมผัสถึงที่</p>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary btn-lg">สั่งซื้อเลย (Order Here)</a>
+                    <a href="#promotion" class="btn btn-outline btn-lg">ดูโปรโมชั่นพิเศษ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ส่วนแสดงสินค้าแนะนำ (Product Grid) -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">SIGNATURE MENU</span>
+                <h2>เมนูเบเกอรี่อบสดใหม่</h2>
+                <p>คัดสรรวัตถุดิบคุณภาพ อบสดใหม่ทุกวัน ในรสชาติที่ลงตัวและทานง่าย</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- สินค้าชิ้นที่ 1 -->
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-01.jpg" alt="ทาร์ตผลไม้">
+                    </div>
+                    <div class="product-info">
+                        <h3>ทาร์ตผลไม้</h3>
+                        <p class="product-desc">ชุ่มฉ่ำ ผลไม้เน้นๆ แป้งทาร์ตกรอบหอมเนยตัดกับความสดชื่นของผลไม้รวม</p>
+                        <div class="product-footer">
+                            <span class="price">60 บาท</span>
+                            <button class="btn btn-primary order-btn" data-product="ทาร์ตผลไม้ (60 บาท)">สั่งเมนูนี้</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- สินค้าชิ้นที่ 2 -->
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-02.jpg" alt="ครัวซองต์เนยสด">
+                    </div>
+                    <div class="product-info">
+                        <h3>ครัวซองต์เนยสด</h3>
+                        <p class="product-desc">อบสดใหม่ หอมเนยทุกคำ กรอบนอกนุ่มใน สัมผัสความละมุนแบบต้นตำรับ</p>
+                        <div class="product-footer">
+                            <span class="price">85 บาท</span>
+                            <button class="btn btn-primary order-btn" data-product="ครัวซองต์เนยสด (85 บาท)">สั่งเมนูนี้</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ส่วนโปรโมชั่นพิเศษ (Promotion Section) -->
+    <section id="promotion" class="promo-section section-padding">
+        <div class="container">
+            <div class="promo-wrapper">
+                <div class="promo-image-col">
+                    <img src="images/promotion.jpg" alt="โปรโมชั่นส่วนลดเบเกอรี่ 10%">
+                </div>
+                <div class="promo-content-col">
+                    <span class="promo-badge">SPECIAL OFFER</span>
+                    <h2>โปรโมชั่นส่วนลดเบเกอรี่ <span class="highlight-text">ลด 10%</span></h2>
+                    <p class="promo-lead">ความอร่อยในทุกเช้าวันใหม่ เบเกอรี่ดี ทำให้ทุกวันพิเศษกว่าเดิม</p>
+                    <ul class="promo-details">
+                        <li>เฉพาะเบเกอรี่ที่ร่วมรายการ</li>
+                        <li>ระยะเวลาโปรโมชั่น: 1 – 30 มิถุนายน</li>
+                        <li>ใช้สิทธิ์ได้ทั้งหน้าร้านและสั่งจัดส่ง</li>
+                    </ul>
+                    <button class="btn btn-primary btn-lg order-btn" data-product="รับสิทธิ์โปรโมชั่นส่วนลดเบเกอรี่ 10%">
+                        รับสิทธิ์ / สั่งซื้อเลย &gt;
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ส่วนจุดเด่นและบริการของร้าน (Highlights Section) -->
+    <section id="highlights" class="highlights-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">WHY DAYBREAK</span>
+                <h2>ทำไมต้องแวะมาที่ DAYBREAK</h2>
+                <p>มากกว่าความอร่อย คือบรรยากาศที่ทำให้ทุกวันของคุณเป็นวันพักผ่อน</p>
+            </div>
+
+            <div class="highlights-grid">
+                <!-- จุดเด่นที่ 1 -->
+                <div class="highlight-card">
+                    <div class="icon-circle">
+                        <img src="images/icon-01.png" alt="Free Wi-Fi">
+                    </div>
+                    <h3>Free Wi-Fi</h3>
+                    <p>เชื่อมต่ออินเทอร์เน็ตความเร็วสูงฟรี นั่งทำงาน อ่านหนังสือ หรือพักผ่อนได้สบายๆ ตลอดวัน</p>
+                </div>
+
+                <!-- จุดเด่นที่ 2 -->
+                <div class="highlight-card">
+                    <div class="icon-circle">
+                        <img src="images/icon-02.png" alt="กาแฟหอมกรุ่น">
+                    </div>
+                    <h3>กาแฟหอมกรุ่น</h3>
+                    <p>คัดสรรเมล็ดกาแฟคั่วคุณภาพดี ชงสดใหม่แก้วต่อแก้ว จับคู่กับเบเกอรี่รสหวานทานง่ายได้อย่างลงตัว</p>
+                </div>
+
+                <!-- จุดเด่นที่ 3 -->
+                <div class="highlight-card">
+                    <div class="icon-circle">
+                        <img src="images/icon-03.png" alt="บรรยากาศอบอุ่น">
+                    </div>
+                    <h3>บรรยากาศอบอุ่น</h3>
+                    <p>ตกแต่งสไตล์โฮมมี่ สบายเหมือนอยู่บ้าน พร้อมบริการจัดส่งความอร่อยตรงถึงหน้าประตูบ้านคุณ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ส่วนท้ายเว็บไซต์ (Footer) -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-wrap">
+                    <img src="images/logo.png" alt="DAYBREAK Logo" class="footer-logo">
+                    <h3>DAYBREAK</h3>
+                </div>
+                <p>Good Bakes Brighter Days — ร้านเบเกอรี่และคาเฟ่สไตล์อบอุ่น รสหวานทานง่าย พร้อมเสิร์ฟความสุขในทุกเช้าวันใหม่</p>
+            </div>
+
+            <div class="footer-contact">
+                <h4>ติดต่อเรา</h4>
+                <p><strong>ที่ตั้งร้าน:</strong> 123 Amphoe Mueang Songkhla</p>
+                <p><strong>เบอร์โทรศัพท์:</strong> <a href="tel:1234567890">123-456-7890</a></p>
+                <p><strong>เวลาเปิด-ปิด:</strong> เปิดบริการทุกวัน 08:00 - 18:00 น.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>เมนูลัด</h4>
+                <ul>
+                    <li><a href="#home">หน้าแรก</a></li>
+                    <li><a href="#menu">เมนูแนะนำ</a></li>
+                    <li><a href="#promotion">โปรโมชั่น</a></li>
+                    <li><a href="#highlights">จุดเด่นของเรา</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DAYBREAK Bakery & Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- หน้าต่างแจ้งเตือนการสั่งซื้อ (Order Modal) -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h3>สั่งซื้อรายการสินค้า</h3>
+            <p id="selectedProductText" class="selected-item">รายการที่เลือก: -</p>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="customerName">ชื่อผู้สั่งซื้อ</label>
+                    <input type="text" id="customerName" required placeholder="ระบุชื่อของคุณ">
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">เบอร์โทรศัพท์ติดต่อ</label>
+                    <input type="tel" id="customerPhone" required placeholder="เช่น 081-234-5678">
+                </div>
+                <div class="form-group">
+                    <label for="orderNote">รายละเอียดเพิ่มเติม / ที่อยู่จัดส่ง</label>
+                    <textarea id="orderNote" rows="3" placeholder="ระบุจำนวน หรือสถานที่จัดส่ง (ถ้ามี)"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">ยืนยันการสั่งซื้อ</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
